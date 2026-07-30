@@ -66,6 +66,18 @@
       "target": "Sustainability",
       "relation": "ADVOCATES_FOR",
       "description": "The homepage links Abu Dhabi’s development to broader sustainability goals."
+    },
+    {
+      "source": "GOCYC",
+      "target": "Abu Dhabi",
+      "relation": "OPERATES_IN",
+      "description": "GOCYC states it provides services and events in Abu Dhabi."
+    },
+    {
+      "source": "GOCYC",
+      "target": "United Arab Emirates",
+      "relation": "OPERATES_IN",
+      "description": "GOCYC describes itself as a UAE homegrown platform operating across the UAE."
     }
   ]
 }

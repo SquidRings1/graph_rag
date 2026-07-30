@@ -19,77 +19,77 @@
       "label": "Capital city",
       "type": "CONCEPT",
       "description": "The political role Abu Dhabi holds within the United Arab Emirates.",
-      "community": 1
+      "community": 0
     },
     {
       "id": "Desert climate",
       "label": "Desert climate",
       "type": "CONCEPT",
       "description": "The climate type described for Abu Dhabi in the weather section.",
-      "community": 2
+      "community": 1
     },
     {
       "id": "Tourism",
       "label": "Tourism",
       "type": "CONCEPT",
       "description": "The article section describing Abu Dhabi\u2019s visitor attractions and annual tourist volume.",
-      "community": 3
+      "community": 0
     },
     {
       "id": "Nova Analytics",
       "label": "Nova Analytics",
       "type": "ORGANIZATION",
       "description": "Fictional AI research company that develops the Compass language model.",
-      "community": 5
+      "community": 2
     },
     {
       "id": "Meridian Press",
       "label": "Meridian Press",
       "type": "ORGANIZATION",
       "description": "Fictional publisher suing Nova Analytics over training data use.",
-      "community": 4
+      "community": 2
     },
     {
       "id": "Compass",
       "label": "Compass",
       "type": "AI_SYSTEM",
       "description": "Fictional language model developed by Nova Analytics.",
-      "community": 4
+      "community": 2
     },
     {
       "id": "Meridian Press v. Nova Analytics",
       "label": "Meridian Press v. Nova Analytics",
       "type": "LEGAL_CASE",
       "description": "Fictional lawsuit over unauthorized use of copyrighted articles as training data.",
-      "community": 5
+      "community": 2
     },
     {
       "id": "Cross-Border Copyright Act",
       "label": "Cross-Border Copyright Act",
       "type": "LEGISLATION",
       "description": "Fictional legislation cited by Meridian Press.",
-      "community": 5
+      "community": 2
     },
     {
       "id": "Fair Use",
       "label": "Fair Use",
       "type": "CONCEPT",
       "description": "Legal doctrine Nova Analytics cites as its defense.",
-      "community": 5
+      "community": 2
     },
     {
       "id": "GOCYC",
       "label": "GOCYC",
       "type": "ORGANIZATION",
       "description": "The UAE-based cycling platform that offers servicing, rentals, events and accessories through its website and app.",
-      "community": 6
+      "community": 3
     },
     {
       "id": "Cycling community",
       "label": "Cycling community",
       "type": "CONCEPT",
       "description": "The rider community GOCYC says it helps users stay connected to through rides, events and updates.",
-      "community": 6
+      "community": 3
     },
     {
       "id": "Sustainability",
@@ -110,10 +110,28 @@
       "label": "Cycling access",
       "type": "CONCEPT",
       "description": "The convenience of getting bicycle services, rentals, events and accessories from home or through the app.",
-      "community": 6
+      "community": 3
     }
   ],
   "links": [
+    {
+      "source": "Abu Dhabi",
+      "target": "United Arab Emirates",
+      "label": "CAPITAL_OF",
+      "description": "The article states Abu Dhabi is the capital city of the United Arab Emirates."
+    },
+    {
+      "source": "Abu Dhabi",
+      "target": "Capital city",
+      "label": "ADVOCATES_FOR",
+      "description": "The article describes Abu Dhabi as holding the capital city role in the UAE."
+    },
+    {
+      "source": "Abu Dhabi",
+      "target": "Tourism",
+      "label": "ADVOCATES_FOR",
+      "description": "The tourism section highlights attractions and annual visitor volume in Abu Dhabi."
+    },
     {
       "source": "Abu Dhabi",
       "target": "Liveable cities",
@@ -127,10 +145,22 @@
       "description": "The homepage links Abu Dhabi\u2019s development to broader sustainability goals."
     },
     {
+      "source": "Abu Dhabi",
+      "target": "GOCYC",
+      "label": "OPERATES_IN",
+      "description": "GOCYC states it provides services and events in Abu Dhabi."
+    },
+    {
       "source": "United Arab Emirates",
       "target": "Sustainability",
       "label": "ADVOCATES_FOR",
       "description": "The homepage ties UAE leadership to driving sustainability across all areas of life."
+    },
+    {
+      "source": "United Arab Emirates",
+      "target": "GOCYC",
+      "label": "OPERATES_IN",
+      "description": "GOCYC describes itself as a UAE homegrown platform operating across the UAE."
     },
     {
       "source": "Nova Analytics",
@@ -175,5 +205,5 @@
       "description": "GOCYC says it helps riders stay connected to the cycling community and get event updates."
     }
   ],
-  "communities": 7
+  "communities": 4
 }

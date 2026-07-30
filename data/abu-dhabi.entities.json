@@ -26,5 +26,24 @@
       "description": "The article section describing Abu Dhabi’s visitor attractions and annual tourist volume."
     }
   ],
-  "relationships": []
+  "relationships": [
+    {
+      "source": "Abu Dhabi",
+      "target": "United Arab Emirates",
+      "relation": "CAPITAL_OF",
+      "description": "The article states Abu Dhabi is the capital city of the United Arab Emirates."
+    },
+    {
+      "source": "Abu Dhabi",
+      "target": "Capital city",
+      "relation": "ADVOCATES_FOR",
+      "description": "The article describes Abu Dhabi as holding the capital city role in the UAE."
+    },
+    {
+      "source": "Abu Dhabi",
+      "target": "Tourism",
+      "relation": "ADVOCATES_FOR",
+      "description": "The tourism section highlights attractions and annual visitor volume in Abu Dhabi."
+    }
+  ]
 }
