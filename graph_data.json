@@ -1,0 +1,179 @@
+{
+  "nodes": [
+    {
+      "id": "Abu Dhabi",
+      "label": "Abu Dhabi",
+      "type": "GOVERNMENT",
+      "description": "The emirate highlighted as a place where GOCYC serves riders and where cycling infrastructure and sustainability are emphasized.",
+      "community": 0
+    },
+    {
+      "id": "United Arab Emirates",
+      "label": "United Arab Emirates",
+      "type": "GOVERNMENT",
+      "description": "The country GOCYC describes as the home of its cycling platform and event coverage.",
+      "community": 0
+    },
+    {
+      "id": "Capital city",
+      "label": "Capital city",
+      "type": "CONCEPT",
+      "description": "The political role Abu Dhabi holds within the United Arab Emirates.",
+      "community": 1
+    },
+    {
+      "id": "Desert climate",
+      "label": "Desert climate",
+      "type": "CONCEPT",
+      "description": "The climate type described for Abu Dhabi in the weather section.",
+      "community": 2
+    },
+    {
+      "id": "Tourism",
+      "label": "Tourism",
+      "type": "CONCEPT",
+      "description": "The article section describing Abu Dhabi\u2019s visitor attractions and annual tourist volume.",
+      "community": 3
+    },
+    {
+      "id": "Nova Analytics",
+      "label": "Nova Analytics",
+      "type": "ORGANIZATION",
+      "description": "Fictional AI research company that develops the Compass language model.",
+      "community": 5
+    },
+    {
+      "id": "Meridian Press",
+      "label": "Meridian Press",
+      "type": "ORGANIZATION",
+      "description": "Fictional publisher suing Nova Analytics over training data use.",
+      "community": 4
+    },
+    {
+      "id": "Compass",
+      "label": "Compass",
+      "type": "AI_SYSTEM",
+      "description": "Fictional language model developed by Nova Analytics.",
+      "community": 4
+    },
+    {
+      "id": "Meridian Press v. Nova Analytics",
+      "label": "Meridian Press v. Nova Analytics",
+      "type": "LEGAL_CASE",
+      "description": "Fictional lawsuit over unauthorized use of copyrighted articles as training data.",
+      "community": 5
+    },
+    {
+      "id": "Cross-Border Copyright Act",
+      "label": "Cross-Border Copyright Act",
+      "type": "LEGISLATION",
+      "description": "Fictional legislation cited by Meridian Press.",
+      "community": 5
+    },
+    {
+      "id": "Fair Use",
+      "label": "Fair Use",
+      "type": "CONCEPT",
+      "description": "Legal doctrine Nova Analytics cites as its defense.",
+      "community": 5
+    },
+    {
+      "id": "GOCYC",
+      "label": "GOCYC",
+      "type": "ORGANIZATION",
+      "description": "The UAE-based cycling platform that offers servicing, rentals, events and accessories through its website and app.",
+      "community": 6
+    },
+    {
+      "id": "Cycling community",
+      "label": "Cycling community",
+      "type": "CONCEPT",
+      "description": "The rider community GOCYC says it helps users stay connected to through rides, events and updates.",
+      "community": 6
+    },
+    {
+      "id": "Sustainability",
+      "label": "Sustainability",
+      "type": "CONCEPT",
+      "description": "The environmental and civic priority the homepage links to Abu Dhabi\u2019s future development.",
+      "community": 0
+    },
+    {
+      "id": "Liveable cities",
+      "label": "Liveable cities",
+      "type": "CONCEPT",
+      "description": "The urban livability goal the page associates with Abu Dhabi\u2019s sport and community facilities.",
+      "community": 0
+    },
+    {
+      "id": "Cycling access",
+      "label": "Cycling access",
+      "type": "CONCEPT",
+      "description": "The convenience of getting bicycle services, rentals, events and accessories from home or through the app.",
+      "community": 6
+    }
+  ],
+  "links": [
+    {
+      "source": "Abu Dhabi",
+      "target": "Liveable cities",
+      "label": "ADVOCATES_FOR",
+      "description": "The page says Abu Dhabi\u2019s sport and community facilities help strengthen its position as one of the world\u2019s most liveable cities."
+    },
+    {
+      "source": "Abu Dhabi",
+      "target": "Sustainability",
+      "label": "ADVOCATES_FOR",
+      "description": "The homepage links Abu Dhabi\u2019s development to broader sustainability goals."
+    },
+    {
+      "source": "United Arab Emirates",
+      "target": "Sustainability",
+      "label": "ADVOCATES_FOR",
+      "description": "The homepage ties UAE leadership to driving sustainability across all areas of life."
+    },
+    {
+      "source": "Nova Analytics",
+      "target": "Meridian Press v. Nova Analytics",
+      "label": "DEFENDANT_IN",
+      "description": "Nova Analytics is the defendant in the case."
+    },
+    {
+      "source": "Nova Analytics",
+      "target": "Fair Use",
+      "label": "ADVOCATES_FOR",
+      "description": "Nova Analytics argues its training process falls under fair use."
+    },
+    {
+      "source": "Meridian Press",
+      "target": "Meridian Press v. Nova Analytics",
+      "label": "FILED_AGAINST",
+      "description": "Meridian Press filed the lawsuit against Nova Analytics."
+    },
+    {
+      "source": "Meridian Press",
+      "target": "Compass",
+      "label": "TRAINED_ON",
+      "description": "Compass was allegedly trained on Meridian Press articles."
+    },
+    {
+      "source": "Meridian Press v. Nova Analytics",
+      "target": "Cross-Border Copyright Act",
+      "label": "REFERENCES",
+      "description": "The case references the Cross-Border Copyright Act."
+    },
+    {
+      "source": "GOCYC",
+      "target": "Cycling access",
+      "label": "ADVOCATES_FOR",
+      "description": "GOCYC promotes easier access to bicycle services, rentals, events and accessories through its platform."
+    },
+    {
+      "source": "GOCYC",
+      "target": "Cycling community",
+      "label": "ADVOCATES_FOR",
+      "description": "GOCYC says it helps riders stay connected to the cycling community and get event updates."
+    }
+  ],
+  "communities": 7
+}

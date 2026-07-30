@@ -1,0 +1,30 @@
+{
+  "entities": [
+    {
+      "name": "Abu Dhabi",
+      "type": "GOVERNMENT",
+      "description": "The capital city of the United Arab Emirates, described on the page as a city and as the largest emirate in the UAE."
+    },
+    {
+      "name": "United Arab Emirates",
+      "type": "GOVERNMENT",
+      "description": "The country Abu Dhabi is the capital city of and a member state of."
+    },
+    {
+      "name": "Capital city",
+      "type": "CONCEPT",
+      "description": "The political role Abu Dhabi holds within the United Arab Emirates."
+    },
+    {
+      "name": "Desert climate",
+      "type": "CONCEPT",
+      "description": "The climate type described for Abu Dhabi in the weather section."
+    },
+    {
+      "name": "Tourism",
+      "type": "CONCEPT",
+      "description": "The article section describing Abu Dhabi’s visitor attractions and annual tourist volume."
+    }
+  ],
+  "relationships": []
+}

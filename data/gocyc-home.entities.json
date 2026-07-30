@@ -1,0 +1,71 @@
+{
+  "entities": [
+    {
+      "name": "GOCYC",
+      "type": "ORGANIZATION",
+      "description": "The UAE-based cycling platform that offers servicing, rentals, events and accessories through its website and app."
+    },
+    {
+      "name": "United Arab Emirates",
+      "type": "GOVERNMENT",
+      "description": "The country GOCYC describes as the home of its cycling platform and event coverage."
+    },
+    {
+      "name": "Abu Dhabi",
+      "type": "GOVERNMENT",
+      "description": "The emirate highlighted as a place where GOCYC serves riders and where cycling infrastructure and sustainability are emphasized."
+    },
+    {
+      "name": "Cycling community",
+      "type": "CONCEPT",
+      "description": "The rider community GOCYC says it helps users stay connected to through rides, events and updates."
+    },
+    {
+      "name": "Sustainability",
+      "type": "CONCEPT",
+      "description": "The environmental and civic priority the homepage links to Abu Dhabi’s future development."
+    },
+    {
+      "name": "Liveable cities",
+      "type": "CONCEPT",
+      "description": "The urban livability goal the page associates with Abu Dhabi’s sport and community facilities."
+    },
+    {
+      "name": "Cycling access",
+      "type": "CONCEPT",
+      "description": "The convenience of getting bicycle services, rentals, events and accessories from home or through the app."
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GOCYC",
+      "target": "Cycling access",
+      "relation": "ADVOCATES_FOR",
+      "description": "GOCYC promotes easier access to bicycle services, rentals, events and accessories through its platform."
+    },
+    {
+      "source": "GOCYC",
+      "target": "Cycling community",
+      "relation": "ADVOCATES_FOR",
+      "description": "GOCYC says it helps riders stay connected to the cycling community and get event updates."
+    },
+    {
+      "source": "United Arab Emirates",
+      "target": "Sustainability",
+      "relation": "ADVOCATES_FOR",
+      "description": "The homepage ties UAE leadership to driving sustainability across all areas of life."
+    },
+    {
+      "source": "Abu Dhabi",
+      "target": "Liveable cities",
+      "relation": "ADVOCATES_FOR",
+      "description": "The page says Abu Dhabi’s sport and community facilities help strengthen its position as one of the world’s most liveable cities."
+    },
+    {
+      "source": "Abu Dhabi",
+      "target": "Sustainability",
+      "relation": "ADVOCATES_FOR",
+      "description": "The homepage links Abu Dhabi’s development to broader sustainability goals."
+    }
+  ]
+}

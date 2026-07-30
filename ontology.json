@@ -1,0 +1,21 @@
+{
+  "entity_types": {
+    "ORGANIZATION": "Companies, labs, industry groups (e.g. an AI company, a rights-holder association)",
+    "PERSON": "Executives, policymakers, judges",
+    "LEGISLATION": "Laws, acts, regulations (e.g. an AI act, a copyright act)",
+    "LEGAL_CASE": "Lawsuits, court rulings",
+    "CONCEPT": "Abstract ideas: fair use, training data, IP rights",
+    "GOVERNMENT": "Nations, regulatory bodies, courts",
+    "AI_SYSTEM": "Specific models or products"
+  },
+  "relation_types": {
+    "FILED_AGAINST": "Plaintiff Organization/Person -> LEGAL_CASE",
+    "DEFENDANT_IN": "Organization/Person -> LEGAL_CASE",
+    "REGULATES": "GOVERNMENT/LEGISLATION -> ORGANIZATION/AI_SYSTEM",
+    "ADVOCATES_FOR": "ORGANIZATION/PERSON -> CONCEPT or policy position",
+    "TRAINED_ON": "AI_SYSTEM -> CONCEPT or dataset type",
+    "PART_OF": "PERSON -> ORGANIZATION",
+    "REFERENCES": "LEGAL_CASE/LEGISLATION -> CONCEPT",
+    "OPPOSES": "ORGANIZATION/GOVERNMENT -> LEGISLATION/CONCEPT"
+  }
+}

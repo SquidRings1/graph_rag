@@ -1,0 +1,66 @@
+{
+  "entities": [
+    {
+      "name": "Nova Analytics",
+      "type": "ORGANIZATION",
+      "description": "Fictional AI research company that develops the Compass language model."
+    },
+    {
+      "name": "Meridian Press",
+      "type": "ORGANIZATION",
+      "description": "Fictional publisher suing Nova Analytics over training data use."
+    },
+    {
+      "name": "Compass",
+      "type": "AI_SYSTEM",
+      "description": "Fictional language model developed by Nova Analytics."
+    },
+    {
+      "name": "Meridian Press v. Nova Analytics",
+      "type": "LEGAL_CASE",
+      "description": "Fictional lawsuit over unauthorized use of copyrighted articles as training data."
+    },
+    {
+      "name": "Cross-Border Copyright Act",
+      "type": "LEGISLATION",
+      "description": "Fictional legislation cited by Meridian Press."
+    },
+    {
+      "name": "Fair Use",
+      "type": "CONCEPT",
+      "description": "Legal doctrine Nova Analytics cites as its defense."
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Meridian Press",
+      "target": "Meridian Press v. Nova Analytics",
+      "relation": "FILED_AGAINST",
+      "description": "Meridian Press filed the lawsuit against Nova Analytics."
+    },
+    {
+      "source": "Nova Analytics",
+      "target": "Meridian Press v. Nova Analytics",
+      "relation": "DEFENDANT_IN",
+      "description": "Nova Analytics is the defendant in the case."
+    },
+    {
+      "source": "Compass",
+      "target": "Meridian Press",
+      "relation": "TRAINED_ON",
+      "description": "Compass was allegedly trained on Meridian Press articles."
+    },
+    {
+      "source": "Meridian Press v. Nova Analytics",
+      "target": "Cross-Border Copyright Act",
+      "relation": "REFERENCES",
+      "description": "The case references the Cross-Border Copyright Act."
+    },
+    {
+      "source": "Nova Analytics",
+      "target": "Fair Use",
+      "relation": "ADVOCATES_FOR",
+      "description": "Nova Analytics argues its training process falls under fair use."
+    }
+  ]
+}
